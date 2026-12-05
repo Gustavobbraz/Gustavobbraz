@@ -1,48 +1,56 @@
+<div align="center">
+
 # Gustavo Braz
 
-**Desenvolvedor de Software & Dados | Engenharia de Dados, Backend & Machine Learning**
+**Software & Data Engineer · Lakehouse Architecture · Machine Learning**
 
-Bacharel em Ciência da Computação e pós-graduando em Ciência de Dados pela UTFPR. Atuo na interseção entre **Engenharia de Software** e **Dados** — construindo desde APIs, automações e aplicações web até arquiteturas Lakehouse, pipelines analíticos e modelos de Machine Learning em produção.
+<sub>B.Sc. in Computer Science · Postgraduate in Data Science at UTFPR</sub>
 
----
+<br/>
 
-### 🚀 Projetos em Destaque
+<a href="https://www.linkedin.com/in/Gustavo-Breno" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:gustavo.braz@powerloc.eng.br">
+  <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
+</a>
+<a href="https://github.com/Gustavobbraz?tab=repositories" target="_blank">
+  <img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=Gustavobbraz&color=00B4D8&style=for-the-badge&label=VIEWS" alt="Profile Views"/>
 
-#### 🧠 Dados, Arquitetura & Machine Learning
-* **📦 iara-box — Lakehouse-in-a-Box & ML Auto-Tuner** *(Em desenvolvimento — TCC UTFPR)*
-  CLI modular em Python e Docker para provisionamento de ambientes Lakehouse locais (Silo/MinIO, Project Nessie, Trino e PySpark), integrando um motor de otimização automática de recursos Spark via Machine Learning (LightGBM/Optuna).
-* **🎯 Radar de Churn B2B & Propensão Sazonal**
-  Aplicação preditiva de ponta a ponta em Python, Scikit-Learn e Streamlit. Combina um modelo de detecção de risco de evasão (fila de ação imediata) com um motor de propensão de compra por data comercial e controle de acessos por perfil.
-* **⚡ Monitoramento & Eficiência Energética (Usinas Termelétricas)**
-  Plataforma analítica em Python, Streamlit e Plotly para telemetria industrial. Consolida KPIs de geração (kWh), consumo específico (L/kWh), detecção automática de desligamentos (potência zero), benchmark entre usinas e auditoria por grupo gerador.
-* **📊 Gram Analytics — Análise de Dados GLPI**
-  Estruturação, tratamento e visualização de indicadores operacionais de chamados e atendimento a partir de dados do GLPI.
-
-#### 💻 Engenharia de Software, Backend & Integrações
-* **⚙️ Sistemas Corporativos & Backends (Powerlemos / Aeropower / Powerlink)**
-  Desenvolvimento de APIs, backends e interfaces web para gestão operacional, automação de fluxos de trabalho e integração de alertas de ordens de serviço via APIs de mensageria (incluindo migração para a Meta WhatsApp Cloud API).
-* **🌐 Aplicações Web & Automações em Python**
-  Construção de sistemas internos para substituição de fluxos manuais em planilhas, integração entre bancos relacionais e entrega de interfaces funcionais para times operacionais.
+</div>
 
 ---
 
-### 🛠️ Stack Tecnológica
+### 👨‍💻 About Me
 
-| Área | Tecnologias & Ferramentas |
-| :--- | :--- |
-| **Desenvolvimento & Backend** | Python, SQL, APIs REST, Git, Automações, Integrações (WhatsApp Cloud API), Frontend Web |
-| **Engenharia & Arquitetura de Dados** | PySpark, Apache Airflow, Trino, Apache Iceberg, Project Nessie, MinIO/Silo, PostgreSQL, SQL Server |
-| **Ciência de Dados & Analytics** | Pandas, Scikit-Learn, LightGBM, Optuna, Streamlit, Plotly, Metabase, Power BI |
-| **Infraestrutura & DevOps** | Docker, Kubernetes (k3s), Linux (Ubuntu) |
+I work at the intersection of **Software Engineering** and **Data Engineering / Data Science**, building end-to-end production solutions — from web applications, backend services, and enterprise integrations to **Data Lakehouse** architectures, distributed pipelines, and **Machine Learning** products.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>💻 Software Engineering</h4>
+      Web applications with <b>Angular</b> and <b>React</b>, REST APIs and backends in <b>Python / FastAPI</b>, workflow automation, and <b>Meta WhatsApp Cloud API</b> integrations.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧱 Data Engineering</h4>
+      <b>Data Lakehouse</b> architectures (Iceberg, Nessie, Trino, PySpark, Airflow), industrial telemetry ingestion, and container orchestration on <b>Docker / k3s</b>.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧠 Data Science & ML</h4>
+      Predictive modeling (B2B Churn, Seasonal Propensity, Spark Auto-Tuning), industrial time-series analytics, and interactive data applications in production.
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🎓 Formação
-* **Pós-graduação em Ciência de Dados** — Universidade Tecnológica Federal do Paraná (UTFPR) *(em andamento)*
-* **Bacharelado em Ciência da Computação**
+### 🧭 End-to-End Architecture I Build
 
----
-
-### 📫 Contato
-* **LinkedIn:** www.linkedin.com/in/gustavo-breno
-* **E-mail:** GUSTAVOBRENO44@GMAIL.COM
+```mermaid
+flowchart LR
+    A["Sources & Systems<br/>SQL Server · ION SCADA<br/>Node-RED · REST APIs"] --> B["Ingestion & Orchestration<br/>Python · Airflow · Docker"]
+    B --> C["Data Lakehouse<br/>Silo/MinIO · Iceberg<br/>Nessie · Trino · PySpark"]
+    C --> D["ML & Analytics<br/>Scikit-Learn · LightGBM<br/>Optuna · Qdrant"]
+    D --> E["Products & Interfaces<br/>Angular · React · FastAPI<br/>Streamlit · Plotly"]
